@@ -1,0 +1,16 @@
+<h1>Registrar Calificación</h1>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Asignatura:</label><br>
+    <input type="text" name="asignatura"><br><br>
+
+    <label>Nota obtenida:</label><br>
+    <input type="number" step="0.01" name="nota_obtenida"><br><br>
+
+    <label>Fecha evaluación:</label><br>
+    <input type="date" name="fecha_evaluacion"><br><br>
+
+    <button type="submit">Guardar</button>
+</form>
